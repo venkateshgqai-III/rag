@@ -1,0 +1,22 @@
+# secrets
+.env
+*.key
+*.pem
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+# data, indexes, models (download, don't commit)
+data/*
+!data/.gitkeep
+*.faiss
+*.parquet
+*.safetensors
+*.bin
+models/
+# misc
+.DS_Store
+.idea/
+.vscode/

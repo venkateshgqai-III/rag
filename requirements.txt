@@ -1,0 +1,13 @@
+# Pin exact versions after the first working run (pip freeze).
+datasets
+sentence-transformers
+faiss-cpu
+rank-bm25
+transformers
+torch
+peft
+fastapi
+uvicorn
+gradio
+pandas
+numpy
