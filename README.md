@@ -1,4 +1,4 @@
-# Real World RAG System (Group 15)
+# Real World RAG System (Group 6)
 
 AIML capstone: evidence-grounded question answering with retrieval-augmented generation.
 Supervisor: Dr. Manish Shrivastava. Mentors: Gopichand, Lokesh.
