@@ -1,0 +1,13 @@
+subset,test_rows,distinct_row_ids,distinct_question_texts,distinct_question_context_pairs,document_occurrences,distinct_document_texts,adherence_true,adherence_false,adherence_missing,zero_relevant_sentences,released_completeness_for_zero_relevant_sentences,source_url
+covidqa,246,246,244,244,984,902,207,39,0,4,"{""1.0"": 4}",https://huggingface.co/datasets/galileo-ai/ragbench/resolve/refs%2Fconvert%2Fparquet/covidqa/test/0000.parquet
+cuad,510,510,41,510,510,102,472,38,0,93,"{""1.0"": 93}",https://huggingface.co/datasets/galileo-ai/ragbench/resolve/refs%2Fconvert%2Fparquet/cuad/test/0000.parquet
+delucionqa,184,92,92,92,552,235,172,12,0,1,"{""1.0"": 1}",https://huggingface.co/datasets/galileo-ai/ragbench/resolve/refs%2Fconvert%2Fparquet/delucionqa/test/0000.parquet
+emanual,132,66,66,66,396,102,118,14,0,0,,https://huggingface.co/datasets/galileo-ai/ragbench/resolve/refs%2Fconvert%2Fparquet/emanual/test/0000.parquet
+expertqa,203,203,203,203,814,808,95,108,0,12,"{""1.0"": 12}",https://huggingface.co/datasets/galileo-ai/ragbench/resolve/refs%2Fconvert%2Fparquet/expertqa/test/0000.parquet
+finqa,2294,1147,1138,1138,6682,1097,2098,196,0,13,"{""1.0"": 13}",https://huggingface.co/datasets/galileo-ai/ragbench/resolve/refs%2Fconvert%2Fparquet/finqa/test/0000.parquet
+hagrid,1318,1318,716,716,3720,1975,1107,211,0,33,"{""1.0"": 33}",https://huggingface.co/datasets/galileo-ai/ragbench/resolve/refs%2Fconvert%2Fparquet/hagrid/test/0000.parquet
+hotpotqa,390,390,390,390,1557,1550,358,32,0,0,,https://huggingface.co/datasets/galileo-ai/ragbench/resolve/refs%2Fconvert%2Fparquet/hotpotqa/test/0000.parquet
+msmarco,423,423,423,423,3487,3481,368,55,0,2,"{""1.0"": 2}",https://huggingface.co/datasets/galileo-ai/ragbench/resolve/refs%2Fconvert%2Fparquet/msmarco/test/0000.parquet
+pubmedqa,2450,1225,1225,1225,12250,5932,1725,725,0,24,"{""1.0"": 24}",https://huggingface.co/datasets/galileo-ai/ragbench/resolve/refs%2Fconvert%2Fparquet/pubmedqa/test/0000.parquet
+tatqa,3338,1669,1652,1669,15376,1272,3222,116,0,4,"{""1.0"": 4}",https://huggingface.co/datasets/galileo-ai/ragbench/resolve/refs%2Fconvert%2Fparquet/tatqa/test/0000.parquet
+techqa,314,157,157,157,1570,769,183,131,0,63,"{""1.0"": 63}",https://huggingface.co/datasets/galileo-ai/ragbench/resolve/refs%2Fconvert%2Fparquet/techqa/test/0000.parquet
